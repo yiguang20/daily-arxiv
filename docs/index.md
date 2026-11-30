@@ -2,7 +2,7 @@
 layout: default
 ---
 
-> Updated on 2026/11/28 14:34:05
+> Updated on 2026/11/30 14:33:20
 
 <summary>Table of Contents</summary>
 
@@ -36,8 +36,8 @@ layout: default
 
 
 - **Trading Before a Committed Rebalance**
-  - Khizar Qureshi | [2611.25762v1](http://arxiv.org/abs/2611.25762v1)
-  - <details><summary>Abstract</summary>An institution must complete a portfolio adjustment, but traders who prepare inventory for it can choose whether to participate. We study how public forecasts affect the institution's cost in a Bayesian execution game with optional activation, transient impact, and uniform-price terminal completion. The curvature of equilibrium cost as a function of the posterior target mean determines the value of information. In the scalar model, information benefits every fixed participation roster. Optional supply can reverse this ranking at entry, at full participation, and in a smooth interior with lognormal activation costs. For centered scalar targets, information weakly lowers cost relative to no information, strictly when the posterior mean is nonzero with positive probability. Centered Gaussian precision gains are always beneficial. An exact symmetric finite-population equilibrium identifies how information resolution and individual strategic size interact near entry. A portfolio extension gives a matrix criterion for the fixed-roster ranking, which can fail under general cross-impact. Even with isotropic execution, shared activation allows equally accurate signals about target magnitude and composition to have opposite execution values under one unchanged prior. Intraday ETF price data is used to characterize target uncertainty and trading conditions without identifying activation or institutional costs.</details>
+  - Khizar Qureshi | [2611.25762v2](http://arxiv.org/abs/2611.25762v2)
+  - <details><summary>Abstract</summary>A public forecast of a committed portfolio adjustment changes both the institution's preparation and the inventory that other traders choose to supply. We characterize its effect on institutional expenditure in a Bayesian quantity game with avoidable activation and uniform-price terminal completion. For scalar targets, every refinement weakly lowers cost when participation is fixed. Optional supply can reverse that ranking: costly inventory may expand too rapidly, or helpful inventory may expand too slowly. The second mechanism persists with smooth cost densities, no pre-event impact, equal temporary charges, and participation near one-half. Favorable comparisons nevertheless hold for centered targets and centered Gaussian signals. For portfolios, we give an exact matrix criterion under which information weakly lowers cost relative to no information for every centered target, even with optional basket activation. Outside these comparisons, equal forecast accuracy need not imply equal execution value. We solve the finite-player equilibrium, give a sufficient condition for uniqueness among all Bayesian equilibria, and identify when individual strategic size reverses the continuum comparison. Fixed-prior experiments based on ETF price paths assess the role of observed target shapes. They characterize the model's information comparisons without estimating activation costs or institutional losses.</details>
 
 
 ### 📅 2026/11/18
