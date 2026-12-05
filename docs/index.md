@@ -2,7 +2,7 @@
 layout: default
 ---
 
-> Updated on 2026/12/04 07:58:54
+> Updated on 2026/12/05 14:20:01
 
 <summary>Table of Contents</summary>
 
@@ -13,6 +13,13 @@ layout: default
 </ol>
 
 ## Trading
+
+### 📅 2026/12/03
+
+- **The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets**
+  - Yiyao Yang | [2612.05866v1](http://arxiv.org/abs/2612.05866v1)
+  - <details><summary>Abstract</summary>Institutional traders increasingly deploy foundation large language models (LLMs) to parse real-time news and execute low-latency algorithmic strategies, yet shared model architectures risk synchronizing order flows across the market. Exploiting the public launch of GPT4 as an exogenous shock in a 24/7 digital asset market free of trading halts, we employ a triple-difference (DDD) design across 20 major digital assets, comparing news-intensive to news-sparse digital assets during acute information arrivals. We uncover a fundamental efficiency-fragility trade-off: while foundation LLMs compress effective bid-ask spreads and accelerate intraday price discovery during news shocks, they simultaneously trigger a 48.30% surge in intraday flash crash tail risk. Using explainable machine learning, including Extreme Gradient Boosting (XGBoost) and Shapley Additive Explanations (SHAP), along with non-parametric bootstrap mediation, we show that non-linear cross-asset algorithmic crowding mediates 47.22% of the tail-risk amplification, whereas granular order splitting acts as a benign liquidity-provision mechanism. At the systemic level, unsupervised regime-switching and network structure analyses reveal that AI-driven synchronization increases latent contagion-regime occupancy, intensifies cross-group return co-movement, and expands multi-asset co-crash breadth by 54.57%. These findings remain robust to macroeconomic confounders, placebo falsifications, and alternative microstructure specifications. Finally, a friction-adjusted out-of-sample backtest demonstrates that conditioning market-making exposure on real-time crowding signals substantially mitigates flash-crash drawdowns. Overall, model homogeneity in AI trading acts as a novel channel of endogenous systemic fragility, underscoring the need for crowding-aware risk controls.</details>
+
 
 ### 📅 2026/12/02
 
@@ -671,11 +678,4 @@ layout: default
 - **Manipulation, Informed Trading, and Regulation in Leveraged Event-Linked Markets**
   - Maksym Nechepurenko | [2605.10486v2](http://arxiv.org/abs/2605.10486v2)
   - <details><summary>Abstract</summary>Leverage does not create manipulation or informed trading in event markets, but it changes their economics. We separate four conduct channels: market-price manipulation, real-world outcome manipulation, resolution-process manipulation, and informed trading that exploits non-public information without changing the event or resolution rule. A capital-constrained amplification model shows that gross directional gains scale with financed exposure while information, influence, concealment, execution, and enforcement costs need not scale proportionally. Leverage therefore weakly enlarges profitable influence opportunities under fixed-cost conditions, but endogenous price impact, convex detection costs, or enforceable position limits can reverse the result. We connect this model to the revised non-portability, taxonomy, and fill-side evidence of the companion papers. Historical-path replay identifies mechanical rule channels, not equilibrium conduct; fill-side address data support concentration analysis but not address-level spoofing or quote-withdrawal claims. The regulatory contribution is a functions-first framework covering product authorization, market-integrity surveillance, event-influence controls, resolution governance, and loss-bearing capital. A July 2026 source snapshot indicates an evolving United States framework and no harmonized cross-jurisdictional category for leveraged event contracts. Legal status remains product- and jurisdiction-specific.</details>
-
-
-### 📅 2026/05/06
-
-- **Dynamic Collateral Control for Permissionless Spot Perpetual Basis Trading**
-  - Anatoly Krestenko et al. | [2605.05089v1](http://arxiv.org/abs/2605.05089v1)
-  - <details><summary>Abstract</summary>We study permissionless spot--perpetual basis trading in decentralized finance as a collateral control problem. The strategy holds spot inventory, hedges directional exposure with a short perpetual, and allocates capital between spot inventory and derivative margin under on-chain liquidity and execution frictions.   The paper delivers three results. First, it solves a static control problem for the collateral share and shows that the risk-constrained formulation provides a more robust operating benchmark relative to the economic optimum. In comparative calibration, the required collateral rises monotonically under volatility stress. The collateral is the lowest for BTC and increases significantly for long tail assets such as LINK and DOGE. Second, the paper derives an asymmetric dynamic extension in which the lower boundary of intervention is solvency driven, and the upper boundary is determined by a trade-off between carry-loss and the cost of rebalancing. Monte Carlo simulation shows that the lower boundary remains structurally relevant, whereas meaningful interior upper triggers survive mainly in the regimes with high carry and low costs. Third, the paper validates an execution-aware implementation with live routed execution and historical backtests. The execution layer shows that the realized wedges are significant, but become worse in the case of selling the basis. This justifies a minimum effective rebalancing size and a positive execution buffer. The historical validation shows that in the case of a fixed control rule the realized performance is predominantly explained by the funding environment.</details>
 
