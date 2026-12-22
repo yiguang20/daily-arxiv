@@ -2,7 +2,7 @@
 layout: default
 ---
 
-> Updated on 2026/12/20 11:53:09
+> Updated on 2026/12/22 13:45:09
 
 <summary>Table of Contents</summary>
 
@@ -13,6 +13,13 @@ layout: default
 </ol>
 
 ## Trading
+
+### 📅 2026/12/19
+
+- **How Much Do You Earn as a Stock Trader? Investment Performance, Trading Costs, and the Implicit Wage of Individual Investors**
+  - Honggao Cao | [2612.31948v1](http://arxiv.org/abs/2612.31948v1)
+  - <details><summary>Abstract</summary>People who trade their own stocks supply both the capital and the labor. How much do they earn for the work? We compare what an investor ends up with after expenses with what she would have had by leaving her investments alone. Dividing the difference by the additional hours spent on trading gives her implicit hourly wage.   Published studies using brokerage records can compare investment outcomes, but the records do not show how many hours investors worked. We use simulations to examine what those hours might pay under different assumptions about forecasting ability, trading costs, and trading frequency. In a five-year simulation of 10,000 investors with modest forecasting ability and a round-trip trading cost of 0.05%, about two-thirds of daily traders whose accounts grew would have ended up with more by leaving their investments alone. The median shortfall relative to holding was 75 cents per hour of work. With trading costs set to zero from the outset, the median gain over holding was six cents per hour. Waiting for stronger forecasts brought the average result close to what investors would have earned by holding, while leaving the hours spent looking for opportunities unchanged. We consider how AI might change that work and why an investor might willingly pay for the chance of an extraordinary gain.</details>
+
 
 ### 📅 2026/12/14
 
@@ -269,8 +276,8 @@ layout: default
 ### 📅 2026/10/17
 
 - **Optimal Trading Filters and the Value of Predictive Signals**
-  - Matteo Smerlak | [2610.24558v1](http://arxiv.org/abs/2610.24558v1)
-  - <details><summary>Abstract</summary>The value of a forecast depends on its accuracy, but also on its actionability. In trading, an investor must translate return forecasts into positions while accounting for trading costs and the lingering impact of earlier trades. We solve the stationary quadratic trading problem with transient price impact using tools from prediction theory: Wiener-Hopf factorization gives the optimal policy as the composition of a conditional forecast and an explicit causal linear filter. We recover the Gârleanu-Pedersen aim-portfolio under exponential resilience and derive fractional trading filters under power-law impact decay, requiring memory beyond finite-dimensional LQR control. At fixed positive risk penalty, signals of equal instantaneous predictive strength have equal frictionless Markowitz value. With trading costs, net attainable value is determined by the mean square of the friction-weighted conditional forecast. Under power-law impact with exposure bleeding, we find an intermediate optimal mean-reversion rate for Ornstein-Uhlenbeck signals.</details>
+  - Matteo Smerlak | [2610.24558v2](http://arxiv.org/abs/2610.24558v2)
+  - <details><summary>Abstract</summary>Two return forecasts of equal instantaneous strength have the same value to a frictionless mean--variance investor. Which forecast is worth more when the price impact of a trade decays gradually? We solve the stationary quadratic trading problem by Wiener--Hopf factorization. The investor forecasts a weighted integral of future drift and applies a causal filter to obtain the optimal position. The mean square of this forecast determines net value. We separate the loss due to incomplete foresight from the cost of following a signal at unfavorable frequencies. Even a perfectly predictable oscillation can attain the sharp value bound at fixed variance or be worth arbitrarily little, depending on its frequency. Under pure power-law impact with decaying exposure and no inventory penalty, an investor with an Ornstein--Uhlenbeck signal trades at a rate proportional to its fractional derivative. Slow signals require sustained replenishment of exposure, while fast signals require frequent adjustment. The most valuable signal in this family has an intermediate decay rate.</details>
 
 
 ### 📅 2026/10/16
@@ -669,11 +676,4 @@ layout: default
 - **Trading in the Sunshine or in the Shade: Market Impact and Adverse Selection on Hyperliquid**
   - Davide Barone et al. | [2606.15715v2](http://arxiv.org/abs/2606.15715v2)
   - <details><summary>Abstract</summary>Whether a market should let large traders disclose their intentions before they trade is a first-order question in market design. Theory is divided: preannouncement can separate uninformed liquidity demand from informed order flow and attract liquidity provision, lowering execution costs, or it can invite front-running and predation. Direct evidence is scarce because credible preannouncement of large orders is almost never observed. We provide such evidence using Hyperliquid, a fully on-chain limit order book for cryptocurrency perpetual futures. In this market a large order can be executed as a time-weighted average price (TWAP) order whose terms are public from inception, constituting a natural form of sunshine trading. We compare 465{,}000 of these preannounced orders with 4.3 million large orders that traders split into many trades without announcing them, reconstructed from account-level data. We test four predictions of Admati and Pfleiderer (1991). We find that announced orders move the price by about 10 basis points less during execution and leave roughly 5 basis points less permanent price impact than comparable unannounced orders. We detect no cost shifted onto traders who do not announce. The displayed order book tilts toward the side that absorbs an announced order, more so for large orders, and other traders trade less in its direction. Finally, we find little to no evidence of front-running of preannounced orders.</details>
-
-
-### 📅 2026/06/07
-
-- **TT-DAC-PS: Twin-Target Deterministic Actor-Critic with Policy Smoothing for Optimal Trade Execution**
-  - Ilia Zaznov et al. | [2606.08379v1](http://arxiv.org/abs/2606.08379v1)
-  - <details><summary>Abstract</summary>This study addresses the optimal execution of large stock sell programs by introducing TT-DAC-PS (Twin-Target Deterministic Actor-Critic with Policy Smoothing), a deterministic actor-critic architecture that combines twin exponential-moving-average critic targets with pessimistic min backup, TD3-style target policy smoothing noise, delayed actor updates, and conservative Q regularisation to curb overestimation. Exploration uses Ornstein-Uhlenbeck (OU) noise with a hybrid schedule: deterministic episode-wise decay, variance-guided adjustment based on recent reward dispersion, and a Soft Actor-Critic (SAC)-style temperature that is learned and mapped to the noise scale. The environment integrates Almgren-Chriss (AC) trade impact with Limit Order Book (LOB) prices and volumes, normalised state features, per-step volume participation caps, and a utility-based reward. The trade execution algorithm is applied to LOB data for ten U.S. stocks. Performance is assessed against reinforcement-learning baseline algorithms, including Proximal Policy Optimisation (PPO), Soft Actor-Critic (SAC), and Advantage Actor-Critic (A2C), as well as alternative trade execution algorithms, including Time-Weighted Average Price (TWAP), Volume-Weighted Average Price (VWAP), and AC. The proposed model consistently reduces mean implementation shortfall percentage with competitive variance, outperforming classical baselines and standard reinforcement-learning benchmark models.</details>
 
