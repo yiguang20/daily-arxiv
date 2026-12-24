@@ -2,7 +2,7 @@
 layout: default
 ---
 
-> Updated on 2026/12/22 13:45:09
+> Updated on 2026/12/24 13:05:18
 
 <summary>Table of Contents</summary>
 
@@ -14,11 +14,25 @@ layout: default
 
 ## Trading
 
+### 📅 2026/12/21
+
+- **What Maker Rebates Buy: Trading Volume, Inventory Risk, and the Price of Participation**
+  - Jintao Li et al. | [2612.34895v2](http://arxiv.org/abs/2612.34895v2)
+  - <details><summary>Abstract</summary>We study per-fill rebates for a risk-averse market maker facing both quote and inventory limits. The marginal certainty-equivalent value of a rebate is the expected fill count under a utility-tilted law, whereas the exchange pays for fills under the physical law. When quote limits fix the quotes, whether a fixed stipend or a per-fill rebate secures participation at lower cost depends on which trading paths generate executions. Under passive trading, price risk at full inventory and bounded unloading rates together impose a sharp ceiling on the long-run certainty equivalent attainable under any bounded per-fill rebate schedule. With a common quote cap, as the market maker's reservation value approaches this ceiling, trading volume approaches a finite limit while rebate expenditure diverges logarithmically. In passive credit-index calibrations, a rebate and a stipend that each match the value of a looser quoting contract induce identical quotes and volume at a tighter cap, and the stipend costs 96% less for CDX$.$NA$.$IG and 93% less for CDX$.$NA$.$HY in the long run. Allowing the market maker to unwind inventory through costly market orders raises the ceiling and substantially reduces the exchange's compensation expenditure.</details>
+
+
 ### 📅 2026/12/19
 
 - **How Much Do You Earn as a Stock Trader? Investment Performance, Trading Costs, and the Implicit Wage of Individual Investors**
   - Honggao Cao | [2612.31948v1](http://arxiv.org/abs/2612.31948v1)
   - <details><summary>Abstract</summary>People who trade their own stocks supply both the capital and the labor. How much do they earn for the work? We compare what an investor ends up with after expenses with what she would have had by leaving her investments alone. Dividing the difference by the additional hours spent on trading gives her implicit hourly wage.   Published studies using brokerage records can compare investment outcomes, but the records do not show how many hours investors worked. We use simulations to examine what those hours might pay under different assumptions about forecasting ability, trading costs, and trading frequency. In a five-year simulation of 10,000 investors with modest forecasting ability and a round-trip trading cost of 0.05%, about two-thirds of daily traders whose accounts grew would have ended up with more by leaving their investments alone. The median shortfall relative to holding was 75 cents per hour of work. With trading costs set to zero from the outset, the median gain over holding was six cents per hour. Waiting for stronger forecasts brought the average result close to what investors would have earned by holding, while leaving the hours spent looking for opportunities unchanged. We consider how AI might change that work and why an investor might willingly pay for the chance of an extraordinary gain.</details>
+
+
+### 📅 2026/12/18
+
+- **Engineered Price Integration and Locally Formed Trading: Evidence from Onchain Perpetuals**
+  - Wen-Ting Wang | [2612.34649v2](http://arxiv.org/abs/2612.34649v2)
+  - <details><summary>Abstract</summary>Onchain perpetuals let currency and gold exposures trade continuously, while the markets that form their reference prices keep session hours. We ask what such a contract trades at when its reference market is closed. Using 7.36 million trades in yen, euro, and gold perpetuals that share one reference architecture on one venue, we compare execution prices with external bid quotes in open and closed sessions; realized oracle updates are not observed. With the external market open, trade-weighted median absolute premiums are 2.2, 4.3, and 5.4 basis points (euro, yen, gold). During closures, execution prices sit roughly two to six times further from the last external quote, varying widely across weekends. Over 13 to 17 weekends per contract (exploratory), local weekend moves usually share the sign of the external reopening gap. Trading activity develops unevenly across the three contracts, and lagged reference-price events add little beyond the venue's own trading history.</details>
 
 
 ### 📅 2026/12/14
@@ -582,6 +596,13 @@ layout: default
   - <details><summary>Abstract</summary>Recent advances in Generative AI have substantially improved financial sentiment analysis through post-trained financial large language models (LLMs). However, existing approaches remain confined to a market-agnostic, supervised learning paradigm that relies on limited, static and human-annotated datasets, and thus are incapable of adapting to evolving market conditions. To address this limitation, we introduce FinSMART, the first market-aligned reinforcement learning framework for financial sentiment analysis, which directly optimizes sentiment signals using realized market outcomes. To deal with the noisy, non-stationary, and multifactorial nature of financial markets, FinSMART incorporates a signal extraction pipeline that combines market-aware data filtering with a discrete asymmetric trading reward, enabling stable reinforcement learning from economically meaningful market feedback. Experimental results demonstrate that FinSMART significantly outperforms existing state-of-the-art methods in profitability, risk-adjusted performance, and sentiment signal quality, improving cumulative trading returns by 220% over the strongest baseline. Uniquely, the FinSMART framework naturally supports market-aware retraining, at any point in time, by replacing costly manual annotation with newly observed financial articles and their realized market outcomes. Such a retraining strategy enables the model to continuously adapt to changing market dynamics, resulting in consistent performance gains over its static counterpart. These findings demonstrate the practical applicability of market-aligned reinforcement learning and highlight its potential as a next-generation paradigm for developing adaptive financial LLMs.</details>
 
 
+### 📅 2026/07/29
+
+- **Pairs Trading: A Change Point Perspective**
+  - Baojun Dou et al. | [2612.35567v1](http://arxiv.org/abs/2612.35567v1)
+  - <details><summary>Abstract</summary>The profitability of pairs trading relies fundamentally on the timely mean reversion of the spread between two historically cointegrated assets. However, financial crises, structural breaks, and regime shifts often cause these cointegrating relationships to break down temporarily, exposing traders to prolonged drawdowns. Additionally, these linkages can just as suddenly re-emerge during recovery periods. This paper addresses two critical operational questions in pairs trading: when to pause the strategy to avoid losses, and when to safely resume it. We formalize these dilemmas as an online change point detection problem and propose a sequential monitoring procedure that flags the earliest transition between states of strong and weak mean reversion in the spread. Our framework accommodates practical settings where the hedge ratio is either known a priori or unknown. For the latter it requires to be estimated from historical data. Theoretically, we derive strong guarantees on the expected detection delay of the procedure, and demonstrate that our procedure is unimprovable, up to logarithmic terms, from a minimax perspective. Empirically, we illustrate the practical value of the framework by incorporating our detector's signals into a live pairs trading strategy, and demonstrate substantial performance gains, evidenced by a marked improvement in the Sharpe ratio over the standard unmonitored implementation.</details>
+
+
 ### 📅 2026/07/16
 
 - **AI Trading: Evaluating Large Language Models for Technical Market Analysis**
@@ -655,25 +676,4 @@ layout: default
 - **Liquidity-Based Audit of Algorithmic Trading Strategies**
   - Irene Aldridge | [2606.29018v2](http://arxiv.org/abs/2606.29018v2)
   - <details><summary>Abstract</summary>We show that net demand for liquidity by algo strategies is identifiable from its trade and price history alone, with no knowledge of its signal or optimization problem. An exact multi-period regret decomposition implies that the sign of this statistic classifies a linear strategy as a net liquidity consumer or provider, recovering the Kyle (1985) informed-trader/market-maker dichotomy from observables alone. Under an AR(1) cost process, the same statistic equals the product of strategy size and the squared Roll (1984) implied spread, making the correction a direct proxy for prevailing illiquidity. Extending to endogenous price impact and aggregating across N correlated strategies yields a liquidity-balance condition whose violation produces welfare loss scaling as N squared, a closed-form fire-sale externality. We calibrate to CRSP equity data (2016-2025), tracking implied spreads through the COVID-19 and 2022 rate-shock episodes, with an estimator computable in O(Tnd) time.</details>
-
-
-### 📅 2026/06/20
-
-- **From electricity prices to profits: multidimensional probabilistic forecasting for BESS trading**
-  - Tomasz Weron et al. | [2608.26122v1](http://arxiv.org/abs/2608.26122v1)
-  - <details><summary>Abstract</summary>This article examines various methods of constructingmultidimensional probabilistic forecasts of electricity prices. Building on the Multiple Split (MS) method, it incorporates forecast averaging across estimation windows of different lengths and compares its performance with that of other, well-established methods. The research demonstrates that the ensemble representation of the price distribution is particularly useful in battery energy storage system (BESS) management. It enables the direct construction of probabilistic forecasts of daily profits. These forecasts can be used to determine optimal charging and discharging hours, as well as to support risk management decisions. The methods are evaluated using data from the German and Spanish day-ahead electricity markets from 2021-2024. The results indicate that theMS method with averaging (MS-ave) generally outperforms the other considered approaches in terms of Prediction Interval Coverage Probability (PICP), the Continuous Ranked Probability Score (CRPS) and the Energy Score (ES). Moreover, it is superior in supporting BESS trading strategies, particularly in case of non-zero operational costs.</details>
-
-
-### 📅 2026/06/15
-
-- **Revisiting Trade-sign Long-memory and Square-root Law price impact**
-  - Chris Angstmann et al. | [2606.16269v2](http://arxiv.org/abs/2606.16269v2)
-  - <details><summary>Abstract</summary>Starting with a coupled discrete reaction--diffusion formulation for the lit and latent order books with non-uniformly sampled event times and meta-order source terms we show how two familiar market-microstructure regularities can emerge from this framework: the long-memory of trade signs associated with the Lillo--Mike--Farmer (LMF) theory and the square-root law (SQRL) of meta-order impact. This uses the locally linear order book and constant participation-rate execution in the front dynamics to reduce the dynamics to a Volterra equation whose leading-order solution then yields the well know result of concave impact trajectory, and a completion impact proportional to the square root of the meta-order size. We then use the interface representation to show how heavy-tailed Pareto meta-order lengths generate power-law trade-sign autocorrelations through the source term. These are familiar derivations, what is slightly different here is that we reinterpret these known derivations to make it clear that LMF law is an event-time sign-memory statement, whereas the square-root law is a physical-time viability statement where subordination can alter the calendar-time impact trajectories depending on the mappings and interpolation used to set continuum operational time.</details>
-
-
-### 📅 2026/06/14
-
-- **Trading in the Sunshine or in the Shade: Market Impact and Adverse Selection on Hyperliquid**
-  - Davide Barone et al. | [2606.15715v2](http://arxiv.org/abs/2606.15715v2)
-  - <details><summary>Abstract</summary>Whether a market should let large traders disclose their intentions before they trade is a first-order question in market design. Theory is divided: preannouncement can separate uninformed liquidity demand from informed order flow and attract liquidity provision, lowering execution costs, or it can invite front-running and predation. Direct evidence is scarce because credible preannouncement of large orders is almost never observed. We provide such evidence using Hyperliquid, a fully on-chain limit order book for cryptocurrency perpetual futures. In this market a large order can be executed as a time-weighted average price (TWAP) order whose terms are public from inception, constituting a natural form of sunshine trading. We compare 465{,}000 of these preannounced orders with 4.3 million large orders that traders split into many trades without announcing them, reconstructed from account-level data. We test four predictions of Admati and Pfleiderer (1991). We find that announced orders move the price by about 10 basis points less during execution and leave roughly 5 basis points less permanent price impact than comparable unannounced orders. We detect no cost shifted onto traders who do not announce. The displayed order book tilts toward the side that absorbs an announced order, more so for large orders, and other traders trade less in its direction. Finally, we find little to no evidence of front-running of preannounced orders.</details>
 
