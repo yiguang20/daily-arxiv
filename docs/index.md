@@ -2,7 +2,7 @@
 layout: default
 ---
 
-> Updated on 2026/12/25 12:52:31
+> Updated on 2026/12/29 14:06:35
 
 <summary>Table of Contents</summary>
 
@@ -13,6 +13,13 @@ layout: default
 </ol>
 
 ## Trading
+
+### 📅 2026/12/25
+
+- **State-Conditional Trading Behavior Across Onchain Execution Identities**
+  - Wen-Ting Wang et al. | [2612.41768v1](http://arxiv.org/abs/2612.41768v1)
+  - <details><summary>Abstract</summary>Uniswap v3 swaps are signed by addresses whose trades can be followed over time. If addresses respond differently to market conditions, modeling this should improve order-flow forecasts. Two models give each address its own propensity to buy; one shares the response to the lagged market state, the other varies it by latent class. The class model improves held-out log score by 0.108 nats per swap in the development pool and passes a pre-specified test in three of four overlapping pools. Responses differ across addresses, although an exploratory rule based on past trading recovers most of the gain in three pools.</details>
+
 
 ### 📅 2026/12/21
 
@@ -669,11 +676,4 @@ layout: default
 - **Regime-Conditional Distributional Comparison of Trading Strategies: A GAMLSS/ZAGA Framework Applied to the S&P 500**
   - Krzysztof Ozimek | [2606.31251v1](http://arxiv.org/abs/2606.31251v1)
   - <details><summary>Abstract</summary>Conventional comparisons of algorithmic trading strategies reduce each performance metric to a single number over the full backtest horizon, thereby discarding information about how performance varies with market conditions. This paper proposes a distributional framework that addresses this shortcoming. A walk-forward backtest of 146 out-of-sample folds on the S&P 500 (2002--2025) is used to compute the Adjusted Information Ratio ($IR^{\ast}$) for a polynomial Support Vector Machine strategy (SVMP) and a buy-and-hold benchmark (BH) in each fold. The resulting $IR^{\ast}$ sequences are modelled jointly via a Generalised Additive Model for Location, Scale and Shape (GAMLSS) with a Zero-Adjusted Gamma (ZAGA) response, with distributional parameters conditioned on market regime covariates: realised volatility and cumulative market momentum. Strategy comparison is conducted through (i) regime-specific differences in expected $IR^{\ast}$ ($ΔE$) and its variance ($ΔVar$), derived analytically from the fitted ZAGA parameters, and (ii) parametric bootstrap tests of three null hypotheses concerning $E(IR^{\ast})$, $Var(IR^{\ast})$, and their ratio, evaluated at six representative market regimes. The results demonstrate that the dominance relationship between SVMP and BH is conditional on market regime. The proposed GAMLSS/ZAGA framework constitutes a methodologically rigorous and practically interpretable alternative to conventional strategy evaluation.</details>
-
-
-### 📅 2026/06/27
-
-- **Liquidity-Based Audit of Algorithmic Trading Strategies**
-  - Irene Aldridge | [2606.29018v2](http://arxiv.org/abs/2606.29018v2)
-  - <details><summary>Abstract</summary>We show that net demand for liquidity by algo strategies is identifiable from its trade and price history alone, with no knowledge of its signal or optimization problem. An exact multi-period regret decomposition implies that the sign of this statistic classifies a linear strategy as a net liquidity consumer or provider, recovering the Kyle (1985) informed-trader/market-maker dichotomy from observables alone. Under an AR(1) cost process, the same statistic equals the product of strategy size and the squared Roll (1984) implied spread, making the correction a direct proxy for prevailing illiquidity. Extending to endogenous price impact and aggregating across N correlated strategies yields a liquidity-balance condition whose violation produces welfare loss scaling as N squared, a closed-form fire-sale externality. We calibrate to CRSP equity data (2016-2025), tracking implied spreads through the COVID-19 and 2022 rate-shock episodes, with an estimator computable in O(Tnd) time.</details>
 
